@@ -42,6 +42,67 @@ namespace ERP.Repository.PgSql.Migrations
                     b.ToTable("Batch");
                 });
 
+            modelBuilder.Entity("ERP.Domain.Core.Entity.ComResults", b =>
+                {
+                    b.Property<int>("ComId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("ComId"));
+
+                    b.Property<string>("CE0001")
+                        .HasColumnType("text");
+
+                    b.Property<string>("CE0002")
+                        .HasColumnType("text");
+
+                    b.Property<string>("CE0003")
+                        .HasColumnType("text");
+
+                    b.Property<string>("CE0004")
+                        .HasColumnType("text");
+
+                    b.Property<string>("CE0005")
+                        .HasColumnType("text");
+
+                    b.Property<string>("CE0006")
+                        .HasColumnType("text");
+
+                    b.Property<string>("CE0007")
+                        .HasColumnType("text");
+
+                    b.Property<string>("CE0008")
+                        .HasColumnType("text");
+
+                    b.Property<string>("CE0009")
+                        .HasColumnType("text");
+
+                    b.Property<string>("CE0010")
+                        .HasColumnType("text");
+
+                    b.Property<string>("CE0011")
+                        .HasColumnType("text");
+
+                    b.Property<string>("CE0012")
+                        .HasColumnType("text");
+
+                    b.Property<string>("Department")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("Semester")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("StudentName")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.HasKey("ComId");
+
+                    b.ToTable("ComResults");
+                });
+
             modelBuilder.Entity("ERP.Domain.Core.Entity.Curriculum", b =>
                 {
                     b.Property<int>("CurriculumId")
@@ -497,6 +558,7 @@ namespace ERP.Repository.PgSql.Migrations
                     b.HasKey("StudentId");
 
                     b.ToTable("Students");
+ DevM
 
                     b.HasData(
                         new
@@ -649,6 +711,8 @@ namespace ERP.Repository.PgSql.Migrations
                             PhoneNumber = "",
                             RegistrationNum = "EG/2022/3554"
                         });
+
+ main
                 });
 
             modelBuilder.Entity("ERP.Domain.Core.Entity.StudentResult", b =>
@@ -735,6 +799,7 @@ namespace ERP.Repository.PgSql.Migrations
                     b.HasKey("TeacherId");
 
                     b.ToTable("Teachers");
+ DevM
 
                     b.HasData(
                         new
@@ -897,6 +962,8 @@ namespace ERP.Repository.PgSql.Migrations
                             Phone = "",
                             PhoneNumber = ""
                         });
+
+ main
                 });
 
             modelBuilder.Entity("ERP.Domain.Core.Entity.Curriculum", b =>
