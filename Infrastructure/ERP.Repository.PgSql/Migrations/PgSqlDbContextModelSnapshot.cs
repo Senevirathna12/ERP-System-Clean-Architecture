@@ -419,6 +419,30 @@ namespace ERP.Repository.PgSql.Migrations
                     b.ToTable("Newmodules");
                 });
 
+            modelBuilder.Entity("ERP.Domain.Core.Entity.Resource", b =>
+                {
+                    b.Property<int>("ResourceId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("ResourceId"));
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<int>("Type")
+                        .HasColumnType("integer");
+
+                    b.HasKey("ResourceId");
+
+                    b.ToTable("Resources");
+                });
+
             modelBuilder.Entity("ERP.Domain.Core.Entity.Semester", b =>
                 {
                     b.Property<int>("SemesterId")
